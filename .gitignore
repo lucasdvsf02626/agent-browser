@@ -67,3 +67,9 @@ docs/package-lock.json
 # next
 .next/
 out/
+
+# Understand-Anything analysis scratch (the graph itself is committed)
+.ua/intermediate/
+.ua/tmp/
+.ua/.trash-*/
+.ua/diff-overlay.json
